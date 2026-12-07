@@ -46,13 +46,13 @@ Petto Companion runs **100% locally on-device** with zero analytics SDKs and zer
 ## First Use & Pricing
 
 1. Download **Petto Companion** free from the App Store (Day-1 interactive preview included).
-2. Tap **Start 16-Day Free Trial** inside the app to unlock all 20 companions, 24 actions, and Device Sync immediately.
+2. Tap **Start 3-Day Free Trial** inside the app to unlock all 30 companions, 26 actions, and Device Sync immediately.
 3. Choose one **Universal Purchase** covering Mac, iPhone, and iPad:
    - **Monthly:** `$2.99 / month`
    - **Yearly (Best Value):** `$14.99 / year`
    - **Lifetime:** `$29.99` one-time purchase
 
-Subscriptions include Apple's **16-day Billing Grace Period** and can be managed or canceled anytime in Apple Account Settings.
+Subscriptions include Apple's **3-day Billing Grace Period** and can be managed or canceled anytime in Apple Account Settings.
 
 ---
 
