@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Petto Companion — 3D Desk Pet &amp; Focus Buddy for Mac, iPhone &amp; iPad</title>
+  <meta name="description" content="Photorealistic 3D desk &amp; screen companions for macOS, iOS, and iPadOS. 5 species × Male &amp; Female × Classic &amp; Fierce styles, reactive to your apps, music, and focus sessions.">
+  <style>
+    :root {
+      --bg: #FBF9F5;
+      --surface: #FFFFFF;
+      --ink: #18181B;
+      --muted: #52525B;
+      --line: rgba(24, 24, 27, 0.10);
+      --coral: #E56B4E;
+      --amber: #E59A34;
+      --sage: #4E8568;
+      --radius: 18px;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #121211;
+        --surface: #1C1C1B;
+        --ink: #F4F4F5;
+        --muted: #A1A1AA;
+        --line: rgba(255, 255, 255, 0.10);
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+    header, main, footer {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 24px 20px;
+    }
+    nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      border-bottom: 1px solid var(--line);
+      padding-bottom: 16px;
+    }
+    .brand {
+      font-weight: 700;
+      font-size: 1.15rem;
+      letter-spacing: -0.02em;
+      text-decoration: none;
+      color: var(--ink);
+    }
+    .nav-links { display: flex; gap: 18px; flex-wrap: wrap; }
+    .nav-links a { color: var(--muted); text-decoration: none; font-size: 0.94rem; font-weight: 500; }
+    .nav-links a:hover { color: var(--coral); }
+    .hero { padding: 52px 0 36px; }
+    .eyebrow {
+      display: inline-block;
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: var(--coral);
+      background: rgba(229, 107, 78, 0.12);
+      padding: 5px 12px;
+      border-radius: 999px;
+      margin-bottom: 16px;
+    }
+    h1 {
+      font-size: clamp(2rem, 4.5vw, 3.2rem);
+      line-height: 1.1;
+      letter-spacing: -0.03em;
+      margin: 0 0 16px;
+      max-width: 18ch;
+    }
+    .lead {
+      font-size: 1.1rem;
+      color: var(--muted);
+      max-width: 60ch;
+      margin: 0 0 28px;
+    }
+    .cta-row { display: flex; gap: 12px; flex-wrap: wrap; }
+    .btn {
+      display: inline-block;
+      padding: 12px 20px;
+      border-radius: 12px;
+      font-weight: 600;
+      text-decoration: none;
+      font-size: 0.96rem;
+      transition: transform 160ms ease-out;
+    }
+    .btn:active { transform: scale(0.97); }
+    .btn-primary { background: var(--coral); color: #FFF; }
+    .btn-secondary { background: var(--surface); color: var(--ink); border: 1px solid var(--line); }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 16px;
+      margin: 36px 0;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 20px;
+    }
+    .card h2 {
+      font-size: 1.08rem;
+      margin: 0 0 8px;
+      letter-spacing: -0.015em;
+    }
+    .card p { margin: 0; color: var(--muted); font-size: 0.94rem; }
+    .pricing {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 26px;
+      margin: 28px 0;
+    }
+    .pricing-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 14px;
+      margin-top: 16px;
+    }
+    .plan {
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 16px;
+    }
+    .plan.featured { border-color: var(--coral); }
+    .price {
+      font-size: 1.55rem;
+      font-weight: 700;
+      font-variant-numeric: tabular-nums;
+      margin: 6px 0 4px;
+    }
+    footer {
+      border-top: 1px solid var(--line);
+      margin-top: 40px;
+      color: var(--muted);
+      font-size: 0.88rem;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    footer a { color: var(--muted); text-decoration: none; }
+    footer a:hover { color: var(--coral); }
+  </style>
+</head>
+<body>
+  <header>
+    <nav aria-label="Primary navigation">
+      <a class="brand" href="./index.html">Petto Companion</a>
+      <div class="nav-links">
+        <a href="./support.html">Support</a>
+        <a href="./privacy.html">Privacy</a>
+        <a href="./privacy-choices.html">Privacy Choices</a>
+        <a href="./compliance.html">Compliance &amp; Accessibility</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <span class="eyebrow">Universal Purchase · macOS 15+ · iOS &amp; iPadOS 17+</span>
+      <h1>Photorealistic 3D Desk &amp; Screen Companions</h1>
+      <p class="lead">
+        Petto Companion brings 20 miniature 3D companions (Stoat, Wolf, Leopard, Tiger, and Fox — Male &amp; Female, Classic &amp; Fierce styles) to your Mac desktop, iPhone, and iPad. Zero keylogging, 100% on-device privacy, native 120 fps motion.
+      </p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="./support.html">Get Support &amp; Quick Start</a>
+        <a class="btn btn-secondary" href="./privacy.html">Read Privacy Policy</a>
+      </div>
+    </section>
+
+    <section class="grid" aria-label="Core features">
+      <article class="card">
+        <h2>20 Companions · Classic &amp; Fierce</h2>
+        <p>Switch anytime between 5 species, Male &amp; Female variants, and two distinct personalities: cozy Classic or sharp, focused Fierce.</p>
+      </article>
+      <article class="card">
+        <h2>Smart, Private Device Sync</h2>
+        <p>Reacts cleanly to active app categories (coding, design, reading, music), idle sleep/wake, 45-minute wellness nudges, battery, thermal state, and Apple Focus Filters — 100% on-device with zero keylogging.</p>
+      </article>
+      <article class="card">
+        <h2>Tactile 120 fps Physics &amp; Scaling</h2>
+        <p>Pet for hearts, click to poke, drag with pendulum dangle &amp; landing squash, shake for dizzy stars, and scale seamlessly from 40% to 250% across Mac, iPhone, iPad, Widgets, Dynamic Island, and PiP.</p>
+      </article>
+    </section>
+
+    <section class="pricing" aria-label="Pricing">
+      <h2 style="margin:0 0 6px;">Simple Universal Pricing — Includes 16-Day Free Trial</h2>
+      <p style="margin:0;color:var(--muted);font-size:0.95rem;">
+        Download free with Day-1 preview, unlock full access free for 16 days, then choose one Universal Purchase covering Mac, iPhone, and iPad.
+      </p>
+      <div class="pricing-grid">
+        <div class="plan">
+          <strong>Monthly</strong>
+          <div class="price">$2.99 <span style="font-size:0.85rem;font-weight:500;color:var(--muted);">/ mo</span></div>
+          <p style="margin:0;font-size:0.86rem;color:var(--muted);">Flexible · Cancel anytime · 16-day Billing Grace Period.</p>
+        </div>
+        <div class="plan featured">
+          <strong>Yearly · Best Value</strong>
+          <div class="price">$14.99 <span style="font-size:0.85rem;font-weight:500;color:var(--muted);">/ yr</span></div>
+          <p style="margin:0;font-size:0.86rem;color:var(--muted);">$1.25/month · Save 58% · Mac, iPhone &amp; iPad.</p>
+        </div>
+        <div class="plan">
+          <strong>Lifetime</strong>
+          <div class="price">$29.99 <span style="font-size:0.85rem;font-weight:500;color:var(--muted);">once</span></div>
+          <p style="margin:0;font-size:0.86rem;color:var(--muted);">One-time payment · Own forever across all your Apple devices.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <span>&copy; 2026 Rareș-Mihail Cristea · Petto Companion (<code>ro.petto.app</code>)</span>
+    <div style="display:flex;gap:14px;flex-wrap:wrap;">
+      <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms of Use (Apple EULA)</a>
+      <a href="./privacy.html">Privacy</a>
+      <a href="./compliance.html">Compliance</a>
+      <a href="./support.html">Support</a>
+    </div>
+  </footer>
+</body>
+</html>

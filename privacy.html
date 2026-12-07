@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy — Petto Companion</title>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", sans-serif; max-width: 740px; margin: 0 auto; padding: 36px 20px; line-height: 1.65; color: #18181B; background: #FBF9F5; }
+    @media (prefers-color-scheme: dark) { body { color: #F4F4F5; background: #121211; } a { color: #F0876D; } }
+    a { color: #E56B4E; }
+    h1, h2 { letter-spacing: -0.02em; }
+    .meta { color: #71717A; font-size: 0.9rem; margin-bottom: 24px; }
+  </style>
+</head>
+<body>
+  <p><a href="./index.html">&larr; Back to Petto Companion</a></p>
+  <h1>Privacy Policy</h1>
+  <p class="meta">Effective Date: December 7, 2026 · App: Petto Companion (<code>ro.petto.app</code>) · Developer: Rareș-Mihail Cristea</p>
+
+  <h2>1. Summary — Zero Data Collection</h2>
+  <p>Petto Companion is designed to operate <strong>100% on-device</strong>. We do not collect, store, sell, or transmit your personal data, analytics, usage telemetry, keystrokes, screen contents, or browsing history to any external server or third-party SDK.</p>
+
+  <h2>2. Device Activity Coordination (On-Device Only)</h2>
+  <p>Optional device-aware companion behaviors use only Apple's sandboxed system APIs entirely in local memory:</p>
+  <ul>
+    <li><strong>macOS Frontmost App Category:</strong> Reads only the active application's bundle identifier category (e.g., coding, design, reading, music) via <code>NSWorkspace</code>. Never reads window titles, document contents, or typed keys.</li>
+    <li><strong>macOS Idle Timer:</strong> Reads only elapsed idle seconds via <code>CGEventSource</code> for sleep/wake and 45-minute break nudges. Zero keylogging.</li>
+    <li><strong>Battery, Thermal &amp; Audio Status:</strong> Reads local power state, thermal pressure, and whether background audio is playing (<code>AVAudioSession.isOtherAudioPlaying</code>) to synchronize animations.</li>
+    <li><strong>iOS/iPadOS Motion &amp; Focus Filters:</strong> Optional local accelerometer tilt and official Apple Focus Filters run strictly on-device.</li>
+  </ul>
+  <p>Every signal can be toggled off independently inside Petto settings at any time.</p>
+
+  <h2>3. Purchases &amp; Subscriptions</h2>
+  <p>In-App Purchases and auto-renewable subscriptions are processed exclusively by Apple via StoreKit 2. We never receive your payment details, credit card number, or Apple Account credentials. Local preferences and trial start date are stored only in on-device <code>UserDefaults</code>.</p>
+
+  <h2>4. Children's Privacy</h2>
+  <p>Petto Companion contains no third-party advertising, behavioral tracking, or external data collection, and complies with global children's privacy standards.</p>
+
+  <h2>5. Contact &amp; Rights (GDPR / CCPA)</h2>
+  <p>Because no personal data is collected or stored on external servers, you remain in full control on your own device (uninstalling the app deletes all local preferences). For privacy questions or GDPR/CCPA requests, see <a href="./privacy-choices.html">User Privacy Choices</a> or <a href="./support.html">Support</a>.</p>
+</body>
+</html>

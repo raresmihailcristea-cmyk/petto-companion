@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 440" role="img" aria-labelledby="hero-title hero-desc">
+  <title id="hero-title">Petto Companion — 3D Desk and Screen Companions for Mac, iPhone, and iPad</title>
+  <desc id="hero-desc">Hero card illustrating Petto Companion across macOS desktop, iPhone Dynamic Island, and iPad with 5 species, Classic and Fierce styles, and 100% on-device privacy.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#17171A"/>
+      <stop offset="65%" stop-color="#1F1D22"/>
+      <stop offset="100%" stop-color="#271E1D"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="76%" cy="46%" r="44%">
+      <stop offset="0%" stop-color="#E56B4E" stop-opacity="0.34"/>
+      <stop offset="55%" stop-color="#F2A83B" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#17171A" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="pawGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFF7ED"/>
+      <stop offset="55%" stop-color="#F6B28D"/>
+      <stop offset="100%" stop-color="#E56B4E"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="440" rx="28" fill="url(#bg)"/>
+  <rect width="1200" height="440" rx="28" fill="url(#glow)"/>
+  <rect x="1.5" y="1.5" width="1197" height="437" rx="26.5" fill="none" stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="2"/>
+
+  <!-- Left column: identity & value -->
+  <rect x="56" y="48" width="332" height="38" rx="19" fill="#E56B4E" fill-opacity="0.18" stroke="#E56B4E" stroke-opacity="0.45"/>
+  <text x="222" y="73" text-anchor="middle" fill="#F8A18A" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', sans-serif" font-size="18" font-weight="600">macOS 15+ · iOS &amp; iPadOS 17+</text>
+
+  <text x="56" y="156" fill="#FAF9F7" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', sans-serif" font-size="60" font-weight="800" letter-spacing="-1.5">Petto Companion</text>
+  <text x="56" y="204" fill="#D4D4D8" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', sans-serif" font-size="25" font-weight="500">Photorealistic 3D desk &amp; screen buddies</text>
+  <text x="56" y="238" fill="#A1A1AA" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', sans-serif" font-size="22" font-weight="400">Reactive to your apps, focus &amp; music — 100% on-device.</text>
+
+  <!-- Feature proof pills -->
+  <rect x="56" y="278" width="194" height="44" rx="12" fill="#FFFFFF" fill-opacity="0.06" stroke="#FFFFFF" stroke-opacity="0.12"/>
+  <text x="153" y="306" text-anchor="middle" fill="#FAF9F7" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="19" font-weight="600">20 Companions</text>
+
+  <rect x="264" y="278" width="190" height="44" rx="12" fill="#FFFFFF" fill-opacity="0.06" stroke="#FFFFFF" stroke-opacity="0.12"/>
+  <text x="359" y="306" text-anchor="middle" fill="#FAF9F7" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="19" font-weight="600">Classic &amp; Fierce</text>
+
+  <rect x="468" y="278" width="198" height="44" rx="12" fill="#5A8F73" fill-opacity="0.22" stroke="#5A8F73" stroke-opacity="0.50"/>
+  <text x="567" y="306" text-anchor="middle" fill="#A7E3C1" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="19" font-weight="600">Zero Keylogging</text>
+
+  <text x="56" y="382" fill="#A1A1AA" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="19" font-weight="500">Stoat · Wolf · Leopard · Tiger · Fox   |   16-Day Free Trial   |   Universal Purchase</text>
+
+  <!-- Right column: Apple stage & sculptural paw emblem -->
+  <rect x="748" y="48" width="396" height="344" rx="24" fill="#111114" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="1.5"/>
+  <!-- Window traffic lights -->
+  <circle cx="778" cy="76" r="6" fill="#E56B4E"/>
+  <circle cx="798" cy="76" r="6" fill="#F2A83B"/>
+  <circle cx="818" cy="76" r="6" fill="#5A8F73"/>
+  <text x="1116" y="82" text-anchor="end" fill="#A1A1AA" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="18" font-weight="600">120 fps · 40%–250%</text>
+
+  <!-- Sculptural paw emblem -->
+  <g transform="translate(946, 206)">
+    <circle cx="0" cy="0" r="88" fill="#E56B4E" fill-opacity="0.10" stroke="#F2A83B" stroke-opacity="0.28" stroke-width="1.5"/>
+    <!-- Main pad -->
+    <path d="M 0 -10 C -26 -10 -46 14 -38 38 C -32 56 -12 52 0 46 C 12 52 32 56 38 38 C 46 14 26 -10 0 -10 Z" fill="url(#pawGrad)"/>
+    <!-- 4 sculpted toes -->
+    <ellipse cx="-44" cy="-22" rx="14" ry="19" transform="rotate(-18 -44 -22)" fill="url(#pawGrad)"/>
+    <ellipse cx="-16" cy="-42" rx="14" ry="20" transform="rotate(-6 -16 -42)" fill="url(#pawGrad)"/>
+    <ellipse cx="16" cy="-42" rx="14" ry="20" transform="rotate(6 16 -42)" fill="url(#pawGrad)"/>
+    <ellipse cx="44" cy="-22" rx="14" ry="19" transform="rotate(18 44 -22)" fill="url(#pawGrad)"/>
+    <!-- Focus glint star -->
+    <path d="M 68 -64 L 73 -50 L 87 -45 L 73 -40 L 68 -26 L 63 -40 L 49 -45 L 63 -50 Z" fill="#F2A83B"/>
+  </g>
+
+  <!-- Bottom status bar in stage card -->
+  <rect x="774" y="324" width="344" height="44" rx="12" fill="#FFFFFF" fill-opacity="0.06"/>
+  <text x="946" y="352" text-anchor="middle" fill="#FAF9F7" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="19" font-weight="600">Mac Desktop · PiP · Dynamic Island</text>
+</svg>

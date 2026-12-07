@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" role="img" aria-labelledby="sig-title sig-desc">
+  <title id="sig-title">Petto Companion On-Device Activity Coordination Pipeline</title>
+  <desc id="sig-desc">Three-stage diagram showing local Apple Sandbox signals feeding the on-device behavior classifier and driving 120 fps animations, physical reactions, and wellness nudges with zero external data transfer.</desc>
+  <rect width="1200" height="320" rx="24" fill="#18181B"/>
+  <rect x="1.5" y="1.5" width="1197" height="317" rx="22.5" fill="none" stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="2"/>
+
+  <text x="48" y="54" fill="#FAF9F7" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', sans-serif" font-size="26" font-weight="700">100% On-Device Activity Coordination (Zero Keylogging)</text>
+
+  <!-- Column 1: Local Signals -->
+  <rect x="48" y="84" width="324" height="196" rx="18" fill="#232327" stroke="#FFFFFF" stroke-opacity="0.10"/>
+  <text x="72" y="120" fill="#F2A83B" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="20" font-weight="700">1. Local OS Signals</text>
+  <text x="72" y="156" fill="#E4E4E7" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="19">• Active App Category</text>
+  <text x="72" y="188" fill="#E4E4E7" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="19">• Idle Timer &amp; 45m Streak</text>
+  <text x="72" y="220" fill="#E4E4E7" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="19">• Battery, Thermal &amp; Audio</text>
+  <text x="72" y="252" fill="#E4E4E7" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="19">• Apple Focus Filters</text>
+
+  <!-- Arrow 1 -->
+  <path d="M 384 182 L 424 182 M 414 172 L 426 182 L 414 192" fill="none" stroke="#E56B4E" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Column 2: Classifier -->
+  <rect x="438" y="84" width="324" height="196" rx="18" fill="#232327" stroke="#E56B4E" stroke-opacity="0.45" stroke-width="1.5"/>
+  <text x="462" y="120" fill="#F8A18A" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="20" font-weight="700">2. Priority Engine</text>
+  <text x="462" y="156" fill="#E4E4E7" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="19">• Sandbox-only rules</text>
+  <text x="462" y="188" fill="#E4E4E7" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="19">• 3s anti-flicker hold</text>
+  <text x="462" y="220" fill="#E4E4E7" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="19">• Classic / Fierce weights</text>
+  <text x="462" y="252" fill="#A7E3C1" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="19">• Zero network calls</text>
+
+  <!-- Arrow 2 -->
+  <path d="M 774 182 L 814 182 M 804 172 L 816 182 L 804 192" fill="none" stroke="#5A8F73" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Column 3: Companion Reaction -->
+  <rect x="828" y="84" width="324" height="196" rx="18" fill="#232327" stroke="#5A8F73" stroke-opacity="0.45" stroke-width="1.5"/>
+  <text x="852" y="120" fill="#A7E3C1" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="20" font-weight="700">3. Live 120 fps Stage</text>
+  <text x="852" y="156" fill="#E4E4E7" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="19">• 24 contextual actions</text>
+  <text x="852" y="188" fill="#E4E4E7" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="19">• 4 physical reactions</text>
+  <text x="852" y="220" fill="#E4E4E7" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="19">• 40%–250% scaling</text>
+  <text x="852" y="252" fill="#E4E4E7" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="19">• Widgets, PiP &amp; Island</text>
+</svg>
