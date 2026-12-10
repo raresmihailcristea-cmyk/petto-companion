@@ -15,7 +15,7 @@
 <body>
   <p><a href="./index.html">&larr; Back to Petto Companion</a></p>
   <h1>Privacy Policy</h1>
-  <p class="meta">Effective Date: December 7, 2026 · App: Petto Companion (<code>ro.petto.app</code>) · Developer: Rareș-Mihail Cristea</p>
+  <p class="meta">Effective Date: December 10, 2026 · App: Petto Companion for macOS (<code>ro.petto.app</code>) · Developer: Rareș-Mihail Cristea</p>
 
   <h2>1. Summary — Zero Data Collection</h2>
   <p>Petto Companion is designed to operate <strong>100% on-device</strong>. We do not collect, store, sell, or transmit your personal data, analytics, usage telemetry, keystrokes, screen contents, or browsing history to any external server or third-party SDK.</p>
@@ -25,8 +25,10 @@
   <ul>
     <li><strong>macOS Frontmost App Category:</strong> Reads only the active application's bundle identifier category (e.g., coding, design, reading, music) via <code>NSWorkspace</code>. Never reads window titles, document contents, or typed keys.</li>
     <li><strong>macOS Idle Timer:</strong> Reads only elapsed idle seconds via <code>CGEventSource</code> for sleep/wake and 45-minute break nudges. Zero keylogging.</li>
-    <li><strong>Battery, Thermal &amp; Audio Status:</strong> Reads local power state, thermal pressure, and whether background audio is playing (<code>AVAudioSession.isOtherAudioPlaying</code>) to synchronize animations.</li>
-    <li><strong>iOS/iPadOS Motion &amp; Focus Filters:</strong> Optional local accelerometer tilt and official Apple Focus Filters run strictly on-device.</li>
+    <li><strong>Battery, Thermal &amp; Audio Status:</strong> Reads local power state, thermal pressure, and CoreAudio playback activity to synchronize animations (puts on headphones only while audio is actively playing).</li>
+    <li><strong>Opt-In Calendar &amp; Birthdays Sync (EventKit):</strong> Disabled by default. Only when enabled by you does Petto read or edit upcoming Calendar events and contact Birthdays locally on your Mac to nudge before meetings or celebrate birthdays.</li>
+    <li><strong>Lazy On-Demand Contacts Lookup (Contacts):</strong> Requested only when you explicitly tap <em>iMessage</em>, <em>Personalize</em>, or <em>Share Mood</em> so the recipient's phone number or email can be pre-selected in Apple Messages. Zero contact or calendar data ever leaves your Mac.</li>
+    <li><strong>Apple Focus Filters &amp; Shortcuts:</strong> Native macOS Focus Filters and 12 Shortcuts run strictly on-device.</li>
   </ul>
   <p>Every signal can be toggled off independently inside Petto settings at any time.</p>
 
