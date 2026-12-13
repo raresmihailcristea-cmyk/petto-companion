@@ -1,38 +1,64 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" role="img" aria-labelledby="sig-title sig-desc">
-  <title id="sig-title">Petto Companion On-Device Activity Coordination Pipeline</title>
-  <desc id="sig-desc">Three-stage diagram showing local Apple Sandbox signals feeding the on-device behavior classifier and driving 120 fps animations, physical reactions, and wellness nudges with zero external data transfer.</desc>
-  <rect width="1200" height="320" rx="24" fill="#18181B"/>
-  <rect x="1.5" y="1.5" width="1197" height="317" rx="22.5" fill="none" stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="2"/>
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1200" height="390" viewBox="0 0 1200 390"
+     role="img" aria-labelledby="title desc">
+  <title id="title">Petto Companion On-Device Activity Coordination Pipeline</title>
+  <desc id="desc">Three-stage local privacy architecture diagram: sandboxed macOS OS signals feed the deterministic priority engine, which drives transparent 3D actions, physical reactions, Focus pills, and OLED Nightstand mode with zero network calls.</desc>
 
-  <text x="48" y="54" fill="#FAF9F7" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', sans-serif" font-size="26" font-weight="700">100% On-Device Activity Coordination (Zero Keylogging)</text>
+  <rect width="1200" height="390" rx="28" fill="#141417"/>
+  <rect x="1.5" y="1.5" width="1197" height="387" rx="27" fill="none" stroke="#35353D" stroke-width="2"/>
 
-  <!-- Column 1: Local Signals -->
-  <rect x="48" y="84" width="324" height="196" rx="18" fill="#232327" stroke="#FFFFFF" stroke-opacity="0.10"/>
-  <text x="72" y="120" fill="#F2A83B" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="20" font-weight="700">1. Local OS Signals</text>
-  <text x="72" y="156" fill="#E4E4E7" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="19">• Active App Category</text>
-  <text x="72" y="188" fill="#E4E4E7" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="19">• Idle Timer &amp; 45m Streak</text>
-  <text x="72" y="220" fill="#E4E4E7" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="19">• Battery, Thermal &amp; Audio</text>
-  <text x="72" y="252" fill="#E4E4E7" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="19">• Apple Focus Filters</text>
+  <g font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', sans-serif">
+    <text x="56" y="54" font-size="28" font-weight="700" fill="#FFFFFF">100% On-Device Activity Coordination</text>
+    <text x="1144" y="54" text-anchor="end" font-size="18" font-weight="600" fill="#7CC29D">Zero Cloud · Zero Keylogging</text>
 
-  <!-- Arrow 1 -->
-  <path d="M 384 182 L 424 182 M 414 172 L 426 182 L 414 192" fill="none" stroke="#E56B4E" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Column 1: Local OS Signals -->
+    <g transform="translate(56 84)">
+      <rect x="0" y="0" width="320" height="264" rx="20" fill="#202025" stroke="#5A8F73" stroke-opacity="0.55" stroke-width="1.5"/>
+      <text x="24" y="40" font-size="22" font-weight="700" fill="#7CC29D">1. Local macOS Signals</text>
+      <rect x="20" y="58" width="280" height="40" rx="10" fill="#18181D"/>
+      <text x="34" y="84" font-size="19" font-weight="500" fill="#F5F5F7">Active App Category</text>
+      <rect x="20" y="108" width="280" height="40" rx="10" fill="#18181D"/>
+      <text x="34" y="134" font-size="19" font-weight="500" fill="#F5F5F7">Real Audio Output State</text>
+      <rect x="20" y="158" width="280" height="40" rx="10" fill="#18181D"/>
+      <text x="34" y="184" font-size="19" font-weight="500" fill="#F5F5F7">Idle, Battery &amp; Thermal</text>
+      <rect x="20" y="208" width="280" height="40" rx="10" fill="#18181D"/>
+      <text x="34" y="234" font-size="19" font-weight="500" fill="#F5F5F7">Opt-In Calendar &amp; Routines</text>
+    </g>
 
-  <!-- Column 2: Classifier -->
-  <rect x="438" y="84" width="324" height="196" rx="18" fill="#232327" stroke="#E56B4E" stroke-opacity="0.45" stroke-width="1.5"/>
-  <text x="462" y="120" fill="#F8A18A" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="20" font-weight="700">2. Priority Engine</text>
-  <text x="462" y="156" fill="#E4E4E7" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="19">• Sandbox-only rules</text>
-  <text x="462" y="188" fill="#E4E4E7" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="19">• 3s anti-flicker hold</text>
-  <text x="462" y="220" fill="#E4E4E7" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="19">• Classic / Fierce weights</text>
-  <text x="462" y="252" fill="#A7E3C1" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="19">• Zero network calls</text>
+    <!-- Connector 1 -> 2 -->
+    <path d="M384 216 L432 216" stroke="#7CC29D" stroke-width="3" stroke-linecap="round"/>
+    <path d="M422 206 L434 216 L422 226" fill="none" stroke="#7CC29D" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
 
-  <!-- Arrow 2 -->
-  <path d="M 774 182 L 814 182 M 804 172 L 816 182 L 804 192" fill="none" stroke="#5A8F73" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Column 2: Sandboxed Priority Engine -->
+    <g transform="translate(440 84)">
+      <rect x="0" y="0" width="320" height="264" rx="20" fill="#241E1F" stroke="#E56B4E" stroke-opacity="0.72" stroke-width="1.5"/>
+      <text x="24" y="40" font-size="22" font-weight="700" fill="#F08065">2. Priority Engine</text>
+      <rect x="20" y="58" width="280" height="40" rx="10" fill="#18181D"/>
+      <text x="34" y="84" font-size="19" font-weight="500" fill="#F5F5F7">Visibility Matrix Filter</text>
+      <rect x="20" y="108" width="280" height="40" rx="10" fill="#18181D"/>
+      <text x="34" y="134" font-size="19" font-weight="500" fill="#F5F5F7">Wall-Clock Focus Timer</text>
+      <rect x="20" y="158" width="280" height="40" rx="10" fill="#18181D"/>
+      <text x="34" y="184" font-size="19" font-weight="500" fill="#F5F5F7">Reduce Motion Gate</text>
+      <rect x="20" y="208" width="280" height="40" rx="10" fill="#18181D"/>
+      <text x="34" y="234" font-size="19" font-weight="500" fill="#F5F5F7">Local UserDefaults Only</text>
+    </g>
 
-  <!-- Column 3: Companion Reaction -->
-  <rect x="828" y="84" width="324" height="196" rx="18" fill="#232327" stroke="#5A8F73" stroke-opacity="0.45" stroke-width="1.5"/>
-  <text x="852" y="120" fill="#A7E3C1" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="20" font-weight="700">3. Live 120 fps Stage</text>
-  <text x="852" y="156" fill="#E4E4E7" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="19">• 24 contextual actions</text>
-  <text x="852" y="188" fill="#E4E4E7" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="19">• 4 physical reactions</text>
-  <text x="852" y="220" fill="#E4E4E7" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="19">• 40%–250% scaling</text>
-  <text x="852" y="252" fill="#E4E4E7" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="19">• Widgets, PiP &amp; Island</text>
+    <!-- Connector 2 -> 3 -->
+    <path d="M768 216 L816 216" stroke="#FFAD52" stroke-width="3" stroke-linecap="round"/>
+    <path d="M806 206 L818 216 L806 226" fill="none" stroke="#FFAD52" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <!-- Column 3: Transparent 3D Stage -->
+    <g transform="translate(824 84)">
+      <rect x="0" y="0" width="320" height="264" rx="20" fill="#202025" stroke="#FFAD52" stroke-opacity="0.62" stroke-width="1.5"/>
+      <text x="24" y="40" font-size="22" font-weight="700" fill="#FFAD52">3. Floating 3D Stage</text>
+      <rect x="20" y="58" width="280" height="40" rx="10" fill="#18181D"/>
+      <text x="34" y="84" font-size="19" font-weight="500" fill="#F5F5F7">Borderless NSPanel Pet</text>
+      <rect x="20" y="108" width="280" height="40" rx="10" fill="#18181D"/>
+      <text x="34" y="134" font-size="19" font-weight="500" fill="#F5F5F7">26 Actions &amp; 4 Reactions</text>
+      <rect x="20" y="158" width="280" height="40" rx="10" fill="#18181D"/>
+      <text x="34" y="184" font-size="19" font-weight="500" fill="#F5F5F7">Smart Glass Floating Pills</text>
+      <rect x="20" y="208" width="280" height="40" rx="10" fill="#18181D"/>
+      <text x="34" y="234" font-size="19" font-weight="500" fill="#F5F5F7">Pure-Black OLED Nightstand</text>
+    </g>
+  </g>
 </svg>
