@@ -112,6 +112,11 @@
       background: var(--coral); color: #fff;
     }
     .cta.neutral { background: var(--surface-soft); color: var(--ink); border: 1px solid var(--line); }
+    .cta.live { background: var(--sage); color: #fff; }
+    .card.live-store {
+      background: linear-gradient(135deg, rgba(61,122,90,0.12), rgba(229,154,52,0.06));
+      border-color: rgba(61, 122, 90, 0.36);
+    }
     .section-label {
       font-size: 0.74rem; font-weight: 700; text-transform: uppercase;
       letter-spacing: 0.08em; color: var(--muted);
@@ -157,7 +162,15 @@
 
     <div class="section-label">Download Petto Companion</div>
     <section class="stack" aria-label="Download platforms">
-      <a class="card primary" href="https://apps.apple.com/app/id6843961651">
+      <a class="card live-store" href="https://apps.microsoft.com/detail/9N8SPV1S7ZLQ" target="_blank" rel="noopener">
+        <div class="left">
+          <span class="title">Petto for Windows 10 / 11 · Live Now</span>
+          <span class="sub">Microsoft Store · Full 657-Clip Catalog · 3-Day Free Trial</span>
+        </div>
+        <span class="cta live">Live · Get</span>
+      </a>
+
+      <a class="card primary" href="https://apps.apple.com/app/id6843961651" target="_blank" rel="noopener">
         <div class="left">
           <span class="title">Petto for macOS</span>
           <span class="sub">Mac App Store · macOS 15+ · Apple Silicon &amp; Intel</span>
@@ -165,15 +178,7 @@
         <span class="cta">App Store</span>
       </a>
 
-      <a class="card" href="https://apps.microsoft.com/detail/9N8SPV1S7ZLQ">
-        <div class="left">
-          <span class="title">Petto for Windows 10 / 11</span>
-          <span class="sub">Microsoft Store · Transparent Always-on-Top Overlay</span>
-        </div>
-        <span class="cta neutral">MS Store</span>
-      </a>
-
-      <a class="card" href="https://play.google.com/store/apps/details?id=ro.petto.app">
+      <a class="card" href="https://play.google.com/store/apps/details?id=ro.petto.app" target="_blank" rel="noopener">
         <div class="left">
           <span class="title">Petto for Android</span>
           <span class="sub">Google Play · Float Over Home Screen &amp; Any App</span>
