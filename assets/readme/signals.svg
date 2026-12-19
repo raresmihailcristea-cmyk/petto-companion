@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg"
-     width="1200" height="390" viewBox="0 0 1200 390"
+     width="1200" height="400" viewBox="0 0 1200 400"
      role="img" aria-labelledby="title desc">
   <title id="title">Petto Companion On-Device Activity Coordination Pipeline</title>
-  <desc id="desc">Three-stage local privacy architecture diagram: sandboxed macOS OS signals feed the deterministic priority engine, which drives transparent 3D actions, physical reactions, Focus pills, and OLED Nightstand mode with zero network calls.</desc>
+  <desc id="desc">Three-stage local privacy architecture diagram: sandboxed macOS OS signals feed the deterministic priority engine, which drives 2,129 offline 3D clips, 576 persistent 3D costume scenes, physical reactions, Focus pills, and OLED Nightstand mode with zero network calls.</desc>
 
-  <rect width="1200" height="390" rx="28" fill="#141417"/>
-  <rect x="1.5" y="1.5" width="1197" height="387" rx="27" fill="none" stroke="#35353D" stroke-width="2"/>
+  <rect width="1200" height="400" rx="28" fill="#141417"/>
+  <rect x="1.5" y="1.5" width="1197" height="397" rx="27" fill="none" stroke="#35353D" stroke-width="2"/>
 
   <g font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', sans-serif">
     <text x="56" y="54" font-size="28" font-weight="700" fill="#FFFFFF">100% On-Device Activity Coordination</text>
@@ -13,52 +13,52 @@
 
     <!-- Column 1: Local OS Signals -->
     <g transform="translate(56 84)">
-      <rect x="0" y="0" width="320" height="264" rx="20" fill="#202025" stroke="#5A8F73" stroke-opacity="0.55" stroke-width="1.5"/>
+      <rect x="0" y="0" width="320" height="272" rx="20" fill="#202025" stroke="#5A8F73" stroke-opacity="0.58" stroke-width="1.5"/>
       <text x="24" y="40" font-size="22" font-weight="700" fill="#7CC29D">1. Local macOS Signals</text>
-      <rect x="20" y="58" width="280" height="40" rx="10" fill="#18181D"/>
-      <text x="34" y="84" font-size="19" font-weight="500" fill="#F5F5F7">Active App Category</text>
-      <rect x="20" y="108" width="280" height="40" rx="10" fill="#18181D"/>
-      <text x="34" y="134" font-size="19" font-weight="500" fill="#F5F5F7">Real Audio Output State</text>
-      <rect x="20" y="158" width="280" height="40" rx="10" fill="#18181D"/>
-      <text x="34" y="184" font-size="19" font-weight="500" fill="#F5F5F7">Idle, Battery &amp; Thermal</text>
-      <rect x="20" y="208" width="280" height="40" rx="10" fill="#18181D"/>
-      <text x="34" y="234" font-size="19" font-weight="500" fill="#F5F5F7">Opt-In Calendar &amp; Routines</text>
+      <rect x="20" y="58" width="280" height="42" rx="10" fill="#18181D"/>
+      <text x="34" y="85" font-size="20" font-weight="500" fill="#F5F5F7">Active App Category</text>
+      <rect x="20" y="110" width="280" height="42" rx="10" fill="#18181D"/>
+      <text x="34" y="137" font-size="20" font-weight="500" fill="#F5F5F7">Verified Media Audio</text>
+      <rect x="20" y="162" width="280" height="42" rx="10" fill="#18181D"/>
+      <text x="34" y="189" font-size="20" font-weight="500" fill="#F5F5F7">Idle, Battery &amp; Thermal</text>
+      <rect x="20" y="214" width="280" height="42" rx="10" fill="#18181D"/>
+      <text x="34" y="241" font-size="20" font-weight="500" fill="#F5F5F7">Opt-In Calendar Events</text>
     </g>
 
     <!-- Connector 1 -> 2 -->
-    <path d="M384 216 L432 216" stroke="#7CC29D" stroke-width="3" stroke-linecap="round"/>
-    <path d="M422 206 L434 216 L422 226" fill="none" stroke="#7CC29D" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M384 220 L432 220" stroke="#7CC29D" stroke-width="3" stroke-linecap="round"/>
+    <path d="M422 210 L434 220 L422 230" fill="none" stroke="#7CC29D" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
 
     <!-- Column 2: Sandboxed Priority Engine -->
     <g transform="translate(440 84)">
-      <rect x="0" y="0" width="320" height="264" rx="20" fill="#241E1F" stroke="#E56B4E" stroke-opacity="0.72" stroke-width="1.5"/>
+      <rect x="0" y="0" width="320" height="272" rx="20" fill="#241E1F" stroke="#E56B4E" stroke-opacity="0.72" stroke-width="1.5"/>
       <text x="24" y="40" font-size="22" font-weight="700" fill="#F08065">2. Priority Engine</text>
-      <rect x="20" y="58" width="280" height="40" rx="10" fill="#18181D"/>
-      <text x="34" y="84" font-size="19" font-weight="500" fill="#F5F5F7">Visibility Matrix Filter</text>
-      <rect x="20" y="108" width="280" height="40" rx="10" fill="#18181D"/>
-      <text x="34" y="134" font-size="19" font-weight="500" fill="#F5F5F7">Wall-Clock Focus Timer</text>
-      <rect x="20" y="158" width="280" height="40" rx="10" fill="#18181D"/>
-      <text x="34" y="184" font-size="19" font-weight="500" fill="#F5F5F7">Reduce Motion Gate</text>
-      <rect x="20" y="208" width="280" height="40" rx="10" fill="#18181D"/>
-      <text x="34" y="234" font-size="19" font-weight="500" fill="#F5F5F7">Local UserDefaults Only</text>
+      <rect x="20" y="58" width="280" height="42" rx="10" fill="#18181D"/>
+      <text x="34" y="85" font-size="20" font-weight="500" fill="#F5F5F7">Visibility Matrix Filter</text>
+      <rect x="20" y="110" width="280" height="42" rx="10" fill="#18181D"/>
+      <text x="34" y="137" font-size="20" font-weight="500" fill="#F5F5F7">Wall-Clock Focus Timer</text>
+      <rect x="20" y="162" width="280" height="42" rx="10" fill="#18181D"/>
+      <text x="34" y="189" font-size="20" font-weight="500" fill="#F5F5F7">Persistent 3D Costumes</text>
+      <rect x="20" y="214" width="280" height="42" rx="10" fill="#18181D"/>
+      <text x="34" y="241" font-size="20" font-weight="500" fill="#F5F5F7">On-Device Intelligence</text>
     </g>
 
     <!-- Connector 2 -> 3 -->
-    <path d="M768 216 L816 216" stroke="#FFAD52" stroke-width="3" stroke-linecap="round"/>
-    <path d="M806 206 L818 216 L806 226" fill="none" stroke="#FFAD52" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M768 220 L816 220" stroke="#FFAD52" stroke-width="3" stroke-linecap="round"/>
+    <path d="M806 210 L818 220 L806 230" fill="none" stroke="#FFAD52" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
 
     <!-- Column 3: Transparent 3D Stage -->
     <g transform="translate(824 84)">
-      <rect x="0" y="0" width="320" height="264" rx="20" fill="#202025" stroke="#FFAD52" stroke-opacity="0.62" stroke-width="1.5"/>
+      <rect x="0" y="0" width="320" height="272" rx="20" fill="#202025" stroke="#FFAD52" stroke-opacity="0.62" stroke-width="1.5"/>
       <text x="24" y="40" font-size="22" font-weight="700" fill="#FFAD52">3. Floating 3D Stage</text>
-      <rect x="20" y="58" width="280" height="40" rx="10" fill="#18181D"/>
-      <text x="34" y="84" font-size="19" font-weight="500" fill="#F5F5F7">Borderless NSPanel Pet</text>
-      <rect x="20" y="108" width="280" height="40" rx="10" fill="#18181D"/>
-      <text x="34" y="134" font-size="19" font-weight="500" fill="#F5F5F7">26 Actions &amp; 4 Reactions</text>
-      <rect x="20" y="158" width="280" height="40" rx="10" fill="#18181D"/>
-      <text x="34" y="184" font-size="19" font-weight="500" fill="#F5F5F7">Smart Glass Floating Pills</text>
-      <rect x="20" y="208" width="280" height="40" rx="10" fill="#18181D"/>
-      <text x="34" y="234" font-size="19" font-weight="500" fill="#F5F5F7">Pure-Black OLED Nightstand</text>
+      <rect x="20" y="58" width="280" height="42" rx="10" fill="#18181D"/>
+      <text x="34" y="85" font-size="20" font-weight="500" fill="#F5F5F7">Borderless NSPanel Pet</text>
+      <rect x="20" y="110" width="280" height="42" rx="10" fill="#18181D"/>
+      <text x="34" y="137" font-size="20" font-weight="500" fill="#F5F5F7">576 3D Costume Scenes</text>
+      <rect x="20" y="162" width="280" height="42" rx="10" fill="#18181D"/>
+      <text x="34" y="189" font-size="20" font-weight="500" fill="#F5F5F7">4 Tactile 3D Reactions</text>
+      <rect x="20" y="214" width="280" height="42" rx="10" fill="#18181D"/>
+      <text x="34" y="241" font-size="20" font-weight="500" fill="#F5F5F7">Pure-Black Nightstand</text>
     </g>
   </g>
 </svg>
