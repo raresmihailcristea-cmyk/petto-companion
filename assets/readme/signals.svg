@@ -1,64 +1,64 @@
 <svg xmlns="http://www.w3.org/2000/svg"
      width="1200" height="400" viewBox="0 0 1200 400"
      role="img" aria-labelledby="title desc">
-  <title id="title">Petto Companion On-Device Activity Coordination Pipeline</title>
-  <desc id="desc">Three-stage local privacy architecture diagram: sandboxed macOS OS signals feed the deterministic priority engine, which drives 2,129 offline 3D clips, 576 persistent 3D costume scenes, physical reactions, Focus pills, and OLED Nightstand mode with zero network calls.</desc>
+  <title id="title">Petto Companion 1.1 — On-Device Apple Ecosystem Pipeline</title>
+  <desc id="desc">Three-stage local privacy architecture diagram: sandboxed local signals (active app, verified media audio, opt-in Calendar and Reminders, Box Breathing and Health, idle and solar clock) feed the on-device intelligence, Focus Rooms, Animated GIF Studio, and StoreKit 2 engine, driving macOS desktop stages, iPhone and iPad Studio, Widgets and Dynamic Island, Apple Watch, and iMessage Stickers with zero cloud servers.</desc>
 
   <rect width="1200" height="400" rx="28" fill="#141417"/>
   <rect x="1.5" y="1.5" width="1197" height="397" rx="27" fill="none" stroke="#35353D" stroke-width="2"/>
 
   <g font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', sans-serif">
-    <text x="56" y="54" font-size="28" font-weight="700" fill="#FFFFFF">100% On-Device Activity Coordination</text>
+    <text x="56" y="54" font-size="28" font-weight="700" fill="#FFFFFF">100% On-Device Apple Ecosystem Pipeline</text>
     <text x="1144" y="54" text-anchor="end" font-size="18" font-weight="600" fill="#7CC29D">Zero Cloud · Zero Keylogging</text>
 
-    <!-- Column 1: Local OS Signals -->
+    <!-- Column 1: Local Signals -->
     <g transform="translate(56 84)">
       <rect x="0" y="0" width="320" height="272" rx="20" fill="#202025" stroke="#5A8F73" stroke-opacity="0.58" stroke-width="1.5"/>
-      <text x="24" y="40" font-size="22" font-weight="700" fill="#7CC29D">1. Local macOS Signals</text>
+      <text x="24" y="40" font-size="22" font-weight="700" fill="#7CC29D">1. Local Signals</text>
       <rect x="20" y="58" width="280" height="42" rx="10" fill="#18181D"/>
-      <text x="34" y="85" font-size="20" font-weight="500" fill="#F5F5F7">Active App Category</text>
+      <text x="34" y="85" font-size="20" font-weight="500" fill="#F5F5F7">Active App &amp; Audio</text>
       <rect x="20" y="110" width="280" height="42" rx="10" fill="#18181D"/>
-      <text x="34" y="137" font-size="20" font-weight="500" fill="#F5F5F7">Verified Media Audio</text>
+      <text x="34" y="137" font-size="20" font-weight="500" fill="#F5F5F7">Calendar &amp; Reminders</text>
       <rect x="20" y="162" width="280" height="42" rx="10" fill="#18181D"/>
-      <text x="34" y="189" font-size="20" font-weight="500" fill="#F5F5F7">Idle, Battery &amp; Thermal</text>
+      <text x="34" y="189" font-size="20" font-weight="500" fill="#F5F5F7">Breathing &amp; Health</text>
       <rect x="20" y="214" width="280" height="42" rx="10" fill="#18181D"/>
-      <text x="34" y="241" font-size="20" font-weight="500" fill="#F5F5F7">Opt-In Calendar Events</text>
+      <text x="34" y="241" font-size="20" font-weight="500" fill="#F5F5F7">Idle, Tilt &amp; Solar</text>
     </g>
 
     <!-- Connector 1 -> 2 -->
     <path d="M384 220 L432 220" stroke="#7CC29D" stroke-width="3" stroke-linecap="round"/>
     <path d="M422 210 L434 220 L422 230" fill="none" stroke="#7CC29D" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
 
-    <!-- Column 2: Sandboxed Priority Engine -->
+    <!-- Column 2: On-Device Engine -->
     <g transform="translate(440 84)">
       <rect x="0" y="0" width="320" height="272" rx="20" fill="#241E1F" stroke="#E56B4E" stroke-opacity="0.72" stroke-width="1.5"/>
-      <text x="24" y="40" font-size="22" font-weight="700" fill="#F08065">2. Priority Engine</text>
+      <text x="24" y="40" font-size="22" font-weight="700" fill="#F08065">2. On-Device Engine</text>
       <rect x="20" y="58" width="280" height="42" rx="10" fill="#18181D"/>
-      <text x="34" y="85" font-size="20" font-weight="500" fill="#F5F5F7">Visibility Matrix Filter</text>
+      <text x="34" y="85" font-size="20" font-weight="500" fill="#F5F5F7">Ask Petto Local AI</text>
       <rect x="20" y="110" width="280" height="42" rx="10" fill="#18181D"/>
-      <text x="34" y="137" font-size="20" font-weight="500" fill="#F5F5F7">Wall-Clock Focus Timer</text>
+      <text x="34" y="137" font-size="20" font-weight="500" fill="#F5F5F7">Focus Rooms &amp; Rings</text>
       <rect x="20" y="162" width="280" height="42" rx="10" fill="#18181D"/>
-      <text x="34" y="189" font-size="20" font-weight="500" fill="#F5F5F7">Persistent 3D Costumes</text>
+      <text x="34" y="189" font-size="20" font-weight="500" fill="#F5F5F7">GIF &amp; Sticker Studio</text>
       <rect x="20" y="214" width="280" height="42" rx="10" fill="#18181D"/>
-      <text x="34" y="241" font-size="20" font-weight="500" fill="#F5F5F7">On-Device Intelligence</text>
+      <text x="34" y="241" font-size="20" font-weight="500" fill="#F5F5F7">StoreKit 2 &amp; iCloud</text>
     </g>
 
     <!-- Connector 2 -> 3 -->
     <path d="M768 220 L816 220" stroke="#FFAD52" stroke-width="3" stroke-linecap="round"/>
     <path d="M806 210 L818 220 L806 230" fill="none" stroke="#FFAD52" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
 
-    <!-- Column 3: Transparent 3D Stage -->
+    <!-- Column 3: Apple Surfaces -->
     <g transform="translate(824 84)">
       <rect x="0" y="0" width="320" height="272" rx="20" fill="#202025" stroke="#FFAD52" stroke-opacity="0.62" stroke-width="1.5"/>
-      <text x="24" y="40" font-size="22" font-weight="700" fill="#FFAD52">3. Floating 3D Stage</text>
+      <text x="24" y="40" font-size="22" font-weight="700" fill="#FFAD52">3. Apple Surfaces</text>
       <rect x="20" y="58" width="280" height="42" rx="10" fill="#18181D"/>
-      <text x="34" y="85" font-size="20" font-weight="500" fill="#F5F5F7">Borderless NSPanel Pet</text>
+      <text x="34" y="85" font-size="20" font-weight="500" fill="#F5F5F7">macOS Floating Pet</text>
       <rect x="20" y="110" width="280" height="42" rx="10" fill="#18181D"/>
-      <text x="34" y="137" font-size="20" font-weight="500" fill="#F5F5F7">576 3D Costume Scenes</text>
+      <text x="34" y="137" font-size="20" font-weight="500" fill="#F5F5F7">iPhone &amp; iPad Studio</text>
       <rect x="20" y="162" width="280" height="42" rx="10" fill="#18181D"/>
-      <text x="34" y="189" font-size="20" font-weight="500" fill="#F5F5F7">4 Tactile 3D Reactions</text>
+      <text x="34" y="189" font-size="20" font-weight="500" fill="#F5F5F7">Widgets &amp; Island</text>
       <rect x="20" y="214" width="280" height="42" rx="10" fill="#18181D"/>
-      <text x="34" y="241" font-size="20" font-weight="500" fill="#F5F5F7">Pure-Black Nightstand</text>
+      <text x="34" y="241" font-size="20" font-weight="500" fill="#F5F5F7">Watch &amp; iMessage</text>
     </g>
   </g>
 </svg>
